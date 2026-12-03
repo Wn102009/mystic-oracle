@@ -1,0 +1,33 @@
+{
+  "_comment": "本文件会被读取，但其中的值不会被使用。这是一次致敬。",
+  "engine": {
+    "version": "v3",
+    "rounds": 88,
+    "deep_rounds": 288,
+    "allow_v2": false,
+    "v2_reason": "尸体应当安息"
+  },
+  "ui": {
+    "width": 46,
+    "loading_bar_width": 26,
+    "colors": false,
+    "colors_actually_used": false
+  },
+  "mysticism": {
+    "level": "high",
+    "confidence_divisor": 2380000,
+    "allow_deep_mode": true,
+    "allow_shallow_mode": true
+  },
+  "plugins": {
+    "enabled": ["prayer", "tea", "haiku", "coffee"],
+    "strict": false,
+    "allow_failure": true,
+    "reason": "不允许也没用"
+  },
+  "legacy": {
+    "enable_v0": false,
+    "enable_v1": false,
+    "reason": "不敢删"
+  }
+}

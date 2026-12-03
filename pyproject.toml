@@ -1,0 +1,27 @@
+# 本文件的作用是让项目看起来可以安装。
+# 实际上不建议安装：装完之后它会出现在 pip list 里，而你不知道怎么卸载它。
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mystic-oracle"
+version = "0.0.0"
+description = "一个不应该被安装的包"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{ name = "前同事", email = "gone@example.com" }]
+license = { text = "WTFPL" }
+keywords = ["oracle", "mystic", "useless", "玄学", "屎山"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Do What The F*ck You Want To Public License",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: Microsoft :: Windows",
+    "Topic :: Religion",
+    "Development Status :: 2 - Pre-Alpha",
+]
+
+[tool.setuptools]
+packages = ["mystic_oracle"]

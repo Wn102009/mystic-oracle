@@ -1,0 +1,17 @@
+# Python 的临时垃圾
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行时长出来的实体档案库（每次开馆都会长）
+var/
+
+# 生成的超大型数据（合计约 480 MB），不进仓库：
+#   void/   300 万行《无用之书》（生成后是 D 盘目录联接，约 259 MB）
+#   annex/  300 万行《外编》（生成后是 D 盘目录联接，约 223 MB）
+# clone 之后跑 `python tools/genesis.py` 与 `python tools/generate_annex.py` 就能重建。
+# 如果你非要把 600 万行一起传上 GitHub，把下面两行注释掉即可（不推荐，仓库会变成半 GB）。
+void/
+annex/
